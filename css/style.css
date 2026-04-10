@@ -1,0 +1,1297 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  margin: 0 auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+/*--mise en page de la navbar--*/
+header {
+  width: 100%;
+  background: #29395bfc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.logo {
+  background: white;
+  border-radius: 40px;
+  color: #29395bfc;
+  flex: 25%;
+  text-align: center;
+}
+.logop {
+  background: white;
+  border-radius: 40px;
+  color: #29395bfc;
+  flex: 20%;
+  text-align: center;
+  padding: 16.5px;
+}
+.logo h1{
+  
+  font-size: 1.5rem;
+}
+.logop a{
+  
+  border-radius: 40px;
+  color: #29395bfc;
+  flex: 25%;
+  text-align: center;
+  text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.menu {
+  float: 75%;
+}
+
+
+.logo h1 {
+  font-size: 1.5rem;
+}
+
+.part2logo {
+  color: #A63A50;
+}
+
+.menu ul {
+  display: flex;
+}
+
+.menu li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.menu a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+}
+
+.menu a:hover {
+  background: white;
+  color: #29395bfc;
+}
+
+/*mise en page page d'acceuil*/
+.acceuil {
+  background-image: url(../images/img_bureau_n.jpg);
+  /*--SourceImage: --*/
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+  justify-content: center;
+
+}
+
+.texteCouleur {
+  color: #1bb5f4;
+  font-size: 4rem;
+  text-align: center;
+  align-items: center;
+  font-weight: bold;
+  font-family: arial;
+  margin: 0;
+}
+
+.textAcceuil {
+  color: white;
+  font-family: arial;
+  font-size: 1.6rem;
+  text-align: center;
+}
+.acceuil a{
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-size: 1.1rem;
+  background: white;
+  padding: 10px;
+
+}
+.acceuil a:hover{
+  background:#1bb5f4 ;
+  color: white;
+}
+
+.presentation {
+  width: 100%;
+  height: 50%;
+  margin-top: -15px;
+  background: #1bb7f4;
+  padding: 60px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text_acceuil_flex {
+  flex: 80%;
+  text-align: left;
+}
+
+.bout_acceil {
+  display: flex;
+  flex: 20%;
+}
+
+.presentation p {
+  color: white;
+  font-size: 1.1em;
+  line-height: 1.4em;
+  letter-spacing: 0.7px;
+  align-items: center;
+}
+
+.presentation .bouton {
+  color: black;
+  background: white;
+  padding: 20px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.presentation .bouton:hover {
+  background: #29395bfc;
+  color: white;
+}
+
+/*mise en page deuxieme partie page d acceuil*/
+.presentation_deu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  /* background:rgba(0, 0, 0, 0.052) ; */
+}
+
+.page_acc_quat{
+  display: flex;
+  padding: 50px;
+}
+.page_acc_quat1{
+  flex: 2;
+  width: 67%;
+}
+.page_acc_quat img{
+  width: 33%;
+}
+
+.apropo_de_nous {
+  text-align: left;
+  line-height: 1.4em;
+  letter-spacing: 0.7px;
+}
+
+.presentation_deu video {
+  max-width: 50%;
+  flex: 40%;
+  height: auto;
+  /* border-radius: 10px; */
+  box-shadow:  inset 0 0 30px rgb(0, 0, 0),   /* ombre interne */
+    inset 0 0 60px rgb(0, 0, 0);
+}
+
+/*mise en place troisieme partie acceuil*/
+
+.pre_graphisme {
+  width: 100%;
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+}
+
+.pre_graphisme img {
+  display: flex;
+  flex: 38%;
+  
+}
+.text_graphi{
+  flex: 58%;
+  margin-left: 4%;
+}
+
+/*mise en page quatrieme partie page d acceuil*/
+
+.technique {
+padding: 40px;
+display: flex;
+flex-direction: column;
+  margin-top: 60px;
+  background-image: url(../images/img_clavier.jpg);
+  /*--img_clavier: https://www.istockphoto.com/photo/desktop-computer-of-programmer-running-ai-machine-learning-software-ai-innovation-gm1493766968-517337061?--*/
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: center;
+  text-align: center;
+  align-items: center;
+}
+
+.technique p {
+  color: #ffffff;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  padding: 20px;
+
+}
+
+.ecoute {
+  display: flex;
+  width: 100%;
+  background-image: url(../images/img_bureau_dev.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+
+}
+
+.ombre_ecout {
+  display: block;
+  align-items: center;
+  text-align: center;
+  background: #1bb7f4e4;
+  padding: 60px;
+}
+
+.para_omb p {
+  color: white;
+  font-size: 2rem;
+
+}
+
+.ombre_ecout a {
+  color: rgb(0, 0, 0);
+  text-align: center;
+  background: rgb(255, 255, 255);
+  padding: 20px;
+  text-decoration: none;
+
+}
+
+
+/*mise en page cinquieme partie */
+
+
+
+
+.acceuil_service {
+  background-image: url(../images/img_acceuil_service.png);
+  /*--SourceImage  img_acceuil_service.jpg:https://unsplash.com/fr/photos/un-ordinateur-portable-un-stylo-et-une-pomme-assis-sur-un-bureau-a-cote-dun-ordinateur-portable-JGZIOASLAKg
+--*/
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+}
+
+.acceuil_realisation {
+  background-image: url(../images/img-dell2.jpg);
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+}
+
+.acceuil_produit_macbook {
+  background-image: url(../images/macBook2.jpg);
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+}
+
+.acceuil_produit_hp {
+  background-image: url(../images/img-hp1.jpg);
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+}
+
+.acceuil_commentaire {
+  background-image: url(../images/img_commentaire.jpg);
+  /*--img_commentaire: https://www.istockphoto.com/photo/social-network-concept-elements-of-this-image-furnished-by-nasa-gm537714858-95471533
+--*/
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+}
+
+.acceuil_nouvelle {
+  background-image: url(../images/img_acceuil_nouvelle.jpg);
+  /*--img_acceuil_novelle: https://www.istockphoto.com/fr/photo/jeune-femme-%C3%A0-la-maison-utilise-lordinateur-portable-pour-le-d%C3%A9filement-et-la-gm1280129533-378522940
+--*/
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+}
+
+.decallage {
+  margin: 0;
+  height: 140px;
+}
+
+.transparence {
+  margin-top: 0;
+  background: rgba(0, 0, 0, 0.122);
+  background-position: center;
+  height: 400px;
+}
+
+.transparence_nouvelle {
+  margin-top: 0;
+  background: rgba(0, 0, 0, 0.569);
+  background-position: center;
+  height: 400px;
+}
+
+.transparence_commentaire {
+  margin-top: 0;
+  background: rgba(0, 0, 0, 0.578);
+  background-position: center;
+  height: 400px;
+}
+
+.transparence_service {
+  margin-top: 0;
+  background: rgba(0, 0, 0, 0.68);
+  background-position: center;
+  height: 400px;
+}
+
+.transparence_realisation {
+  margin-top: 0;
+  background: rgba(0, 0, 0, 0.68);
+  background-position: center;
+  height: 400px;
+}
+
+.text_graphi1 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  line-height: 1.5em;
+  letter-spacing: 0.7px;
+  color: #7a7b7b;
+}
+
+/*-- detail produit--*/
+.avantage {
+  margin-bottom: 40px;
+  background: #7a7b7b59;
+  height: 300px;
+  padding: 20px;
+}
+
+.avantage img {
+  float: left;
+  margin-right: 40px;
+
+
+  margin-right: 40px;
+}
+
+.avantage h3 {
+  margin-top: 60px;
+  color: #1bb7f4;
+}
+
+.note {
+  margin-top: 15px;
+  height: 300px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+   border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background: white;
+  
+
+}
+
+.note img {
+  float: left;
+  margin-right: 40px;
+}
+
+.note h3 {
+  margin-top: 60px;
+  
+}
+
+.caracteristique {
+  color: #1bb7f4;
+}
+
+.detail {
+  margin-top: 40px;
+}
+
+/*-- page nouvelle--*/
+
+.carte {
+  margin: 40px 0 40px 0;
+  padding: 20px;
+  text-align: center;
+  margin: 20px;
+}
+
+.premiere_carte {
+  border: 1px solid #7a7b7b;
+  border-radius: 8px;
+  height: 250px;
+  width: 420px;
+  display: inline-block;
+  overflow: hidden;
+  margin-left: 10px;
+  margin-bottom: 10px;
+}
+
+.premiere_carte .part1 {
+  display: inline-block;
+  text-align: left;
+  width: 230px;
+  height: 239px;
+  padding: 15px;
+}
+
+.premiere_carte .part2 {
+  display: inline-block;
+  background: #7a7b7b;
+  height: 250px;
+  width: 180px;
+  margin-top: 0px;
+  float: right;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.premiere_carte .part2 p {
+  margin-top: 100px;
+}
+
+.premiere_carte .part1 a {
+  text-decoration: none;
+}
+
+.ombre_ecout a:hover {
+  background: #29395bfc;
+  color: white;
+}
+
+.devise {
+  color: #7a7b7b;
+  font-size: 2rem;
+  line-height: 1.2em;
+  letter-spacing: 0.7px;
+  font-weight: bold;
+}
+
+/*-- page services --*/
+/*-- service1 --*/
+.service1 {
+  margin-top: 70px;
+  margin-bottom: 110px;
+}
+
+.titre_service1 {
+  float: left;
+  width: 65%;
+  margin-right: 30px;
+  line-height: 1.4em;
+  letter-spacing: 0.7px;
+}
+
+.devise_service1 {
+  color: #7a7b7b;
+  font-size: 2rem;
+  line-height: 1.2em;
+  letter-spacing: 0.7px;
+  font-weight: bold;
+}
+
+/*-- service2 --*/
+
+.service2_back {
+  height: 450px;
+  background: #7a7b7b12;
+  margin-bottom: 80px;
+  padding: 30px;
+}
+
+.service2 {}
+
+.service2 img {
+  float: left;
+  margin-right: 30px;
+}
+
+.titre_service2 {
+  line-height: 1.4em;
+  letter-spacing: 0.7px;
+
+}
+
+.devise_service2 {
+  color: #7a7b7b;
+  font-size: 2rem;
+  line-height: 1.2em;
+  letter-spacing: 0.7px;
+  font-weight: bold;
+}
+
+/*-- service3 --*/
+
+.service3 {
+  margin-bottom: 110px;
+}
+
+.titre_service3 {
+  float: left;
+  width: 65%;
+  margin-right: 30px;
+  line-height: 1.4em;
+  letter-spacing: 0.7px;
+
+}
+
+.devise_service3 {
+  color: #7a7b7b;
+  font-size: 2rem;
+  line-height: 1.2em;
+  letter-spacing: 0.7px;
+  font-weight: bold;
+}
+
+/*-- service4 --*/
+.service4_back {
+  height: 450px;
+  background: #7a7b7b12;
+  margin-bottom: 80px;
+  padding: 30px;
+}
+
+.service4 img {
+  float: left;
+  margin-right: 30px;
+}
+
+.titre_service4 {
+
+  line-height: 1.4em;
+  letter-spacing: 0.7px;
+
+}
+
+.devise_service4 {
+  color: #7a7b7b;
+  font-size: 2rem;
+  line-height: 1.2em;
+  letter-spacing: 0.7px;
+  font-weight: bold;
+}
+
+/*-- service4 --*/
+
+.service5 {
+  margin-bottom: 110px;
+}
+
+.titre_service5 {
+  float: left;
+  width: 65%;
+  margin-right: 30px;
+  line-height: 1.4em;
+  letter-spacing: 0.7px;
+
+}
+
+.devise_service5 {
+  color: #7a7b7b;
+  font-size: 2rem;
+  line-height: 1.2em;
+  letter-spacing: 0.7px;
+  font-weight: bold;
+}
+
+/*-- réalisation--*/
+.mes-prep{
+  display: flex;
+  margin: 25px;
+  padding: 10px;
+}
+.mes-pres-p1, 
+.mes-pres-p2,
+.mes-pres-p3{
+  margin: 25px;
+}
+.mes-prep h3{
+  font-size: 0.8rem;
+}
+.mes-prep p{
+  font-size: 0.5rem;
+}
+.prof{
+  display: flex;
+  justify-content: space-between;
+}
+.pres-produit{
+  height: 400px;
+  background: #29395b82;
+  margin: 50px 0 50px 0;
+  display: flex;
+  padding:90px;
+  overflow: hidden;
+  justify-content: center;
+}
+.pres-produit img{
+  margin-right: 20px;
+  border-radius: 5px;
+  border: 10px solid #7a7b7b;
+}
+.section-cartes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1600px;
+  margin: auto;
+  margin-bottom: 50px;
+}
+
+
+
+.carte1vert,
+.carte2gris,
+.carte3bleu,
+.carte4vert,
+.carte5gris,
+.carte6bleu { 
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 30%;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  height: 400px;
+  margin: 15px;
+}
+
+.carte1vert:hover,
+.carte2gris:hover,
+.carte3bleu:hover,
+.carte4vert:hover,
+.carte5gris:hover,
+.carte6bleu:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+
+.contenu {
+  padding: 25px;
+  flex-grow: 1;  
+}
+.contenu a{
+  text-decoration: none;
+}
+
+h3 {
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 0.95rem;
+}
+
+
+.image {
+  width: 100%;
+  margin-top: auto;
+}
+
+.image img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 5px 5px 5px 5px;
+}
+
+
+.carte1vert,
+.carte4vert { background: #1bb7f480; }
+.carte2gris,
+.carte5gris { background: #29395b82; }
+.carte3bleu,
+.carte6bleu { background: #a63a507f; }
+
+
+/*
+
+
+.bouttonretour {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  display: inline-block;
+  margin-left: 380px;
+  margin-bottom: 40px;
+  background: #1bb7f4e4;
+  padding: 20px;
+}
+
+.bouttonretour:hover {
+  background: #29395bfc;
+}
+
+/*-- avis clients --*/
+
+.commentaire {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  display: inline-block;
+  text-align: center;
+  height: 800px;
+  overflow: hidden;
+
+}
+
+.commentaire1 {
+  vertical-align: top;
+  /*- question au prof-*/
+  border: solid 1px #7a7b7b;
+  width: 290px;
+  height: 720px;
+  text-align: center;
+  padding: 20px;
+  color: #7a7b7b;
+  display: inline-block;
+  margin: 10px;
+}
+
+.commentaire_cntrer {
+  text-align: justify;
+  font-family: Arial, sans-serif;
+
+
+}
+
+.span_pr_commentaire {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.763);
+}
+
+.commentaire1 img {
+  border-radius: 100%;
+}
+
+.span2_pr_commentaire {
+  color: rgba(0, 0, 0, 0.763);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.span3_pr_commentaire {
+  color: #1bb7f4e4;
+}
+
+/*-- premiere banniere vommentaire --*/
+
+.image_commentaire {
+  background-image: url(../images/img_clavier.jpg);
+  /*--img_commentaire: https://www.istockphoto.com/photo/social-network-concept-elements-of-this-image-furnished-by-nasa-gm537714858-95471533
+--*/
+  background-attachment: fixed;
+  height: 700px;
+  margin-bottom: 80px;
+  text-align: center;
+  padding: 100px;
+}
+
+.image_commentaire p {
+  color: white;
+  font-weight: bold;
+  font-size: 2.5rem;
+
+}
+
+
+/*-- mise en page contact--*/
+
+
+.acceuil_contact {
+  background-image: url(../images/img_contact.png);
+  /*-- img_contact: https://unsplash.com/fr/photos/un-groupe-de-formes-abstraites-flottant-dans-lair-KvW2dYlAkfM
+--*/
+  background-attachment: fixed;
+  height: 400px;
+  background-position: center;
+  margin-bottom: 0px;
+}
+
+.banniere_cont {
+  background-image: url(../images/img2_contact.png);
+  /*-- img_contact2: https://unsplash.com/fr/photos/une-table-avec-un-ordinateur-portable-un-telephone-portable-et-dautres-appareils-electroniques-mGd-yP8QwMQ
+--*/
+  height: 600px;
+  overflow: hidden;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+
+}
+
+.banniere_fond {
+  background: #ffffff;
+  height: 200px;
+  margin-top: 400px;
+  display: block;
+  padding: 20px;
+
+}
+
+.banniere_fond a {
+  display: block;
+  text-align: center;
+  margin: 20px;
+  text-decoration: none;
+  color: #29395bfc;
+  font-weight: bold;
+
+}
+
+.mail,
+.tel {
+  font-style: normal;
+}
+
+/*--mise en place du footer --*/
+footer {
+  background: #29395bfc;
+  color: white;
+}
+
+/*-- mise en place de la premiere partie du footer--*/
+.foot1 {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.description1,
+.description2,
+.description3 {
+  flex: 1;
+  margin-right: 20px;
+  line-height: 1.5;
+}
+
+.nom_ent {
+  background: white;
+  color: #29395bfc;
+  font-weight: bold;
+  justify-content: center;
+  align-items: center;
+  padding: 7px;
+  text-align: center;
+  border-radius: 30px;
+  font-size: 1.5rem;
+}
+
+.description1 a {
+  text-decoration: none;
+  color: white;
+}
+
+.preference,
+.projet_recent0 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.pref1,
+.pref2,
+.pref3,
+.projet_recent1,
+.projet_recent2,
+.projet_recent3,
+.projet_recent4,
+.projet_recent5,
+.projet_recent6 {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.657);
+}
+
+.projet_recent6 {
+  margin-bottom: 50px;
+}
+
+.description3 a {
+  color: white;
+  background: #1bb7f4;
+  padding: 20px;
+}
+
+.description3 a:hover {
+  background-color: white;
+  color: #29395bfc;
+}
+
+/*--mise en page de la deuxieme partie du footer--*/
+
+.foot2 {
+  display: flex;
+  background: #1bb7f4;
+  padding: 10px;
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.foot2 a {
+  text-decoration: none;
+}
+
+
+
+
+
+/* 
+.description1 .suite_nom_ent {
+  line-height: 1.5em;
+  letter-spacing: 0.7px;
+}
+
+.description1 .nom_ent {
+  color: #1bb7f4;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.description1 .suite_nom_ent {
+  color: white;
+}
+
+.description1 a {
+  color: white;
+  text-decoration: none;
+  padding: 20px 20px 20px 0px;
+}
+
+.description2 {
+  display: inline-block;
+  width: 250px;
+  margin: 20px;
+}
+
+.description2 .preference {
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.description2 .descr_pref {
+  color: white;
+  line-height: 1.5em;
+  letter-spacing: 0.7px;
+
+}
+
+.description2 .pref1 {
+
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.682);
+  padding-bottom: 10px;
+
+}
+
+.description2 .pref2 {
+
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.682);
+  padding-bottom: 10px;
+
+}
+
+.description2 .pref3 {
+
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.682);
+  padding-bottom: 10px;
+
+}
+
+.description3 {
+  display: inline-block;
+  width: 250px;
+  margin: 20px;
+}
+
+.description3 .projet_recent1 {
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+
+}
+
+.description3 .projet_recent2,
+.description3 .projet_recent3,
+.description3 .projet_recent4,
+.description3 .projet_recent5,
+.description3 .projet_recent6 {
+  color: white;
+  border-bottom: 1px solid rgb(255, 255, 255);
+  padding-bottom: 10px;
+}
+
+article ul {
+  display: inline-block;
+}
+
+article .mots-cles li {
+  display: inline-block;
+  margin: 20px;
+  border-bottom: 2px solid black;
+}
+
+.foot1 .retour {
+  color: white;
+  background: #1bb7f4;
+  padding: 15px;
+  margin-left: 900px;
+}
+
+.foot1 .retour:hover {
+  background: rgb(255, 255, 255);
+  color: #29395bfc;
+}
+
+.foot2 {
+  height: 50px;
+  background: #1bb7f4;
+  margin-bottom: 0;
+}
+
+.foot2 p {
+  color: white;
+  text-align: center;
+  padding: 20px;
+
+}
+
+.foot2 a {
+  text-decoration: none;
+} */
+/* RESET (optionnel mais propre) */
+/* SECTION */
+/* SECTION */
+
+
+
+
+/*h
+h
+
+h
+h
+h
+
+
+
+
+.product-content h1 {
+  margin-top: 0;
+}
+
+.price {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #E53935;
+  margin-bottom: 15px;
+}
+
+.features li {
+  margin-bottom: 5px;
+}
+
+/* Tableau moderne */
+
+.img-detail{
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+.img-detail img{
+  width: 50%;
+  border: 2px solid white;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-table th,
+.product-table td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.product-table th {
+  background-color: #f0f0f0;
+  font-weight: 600;
+}
+
+.product-table tr:last-child td {
+  border-bottom: none;
+}
+
+.product-table tr:hover {
+  background-color: #f9f9f9;
+  transform: translateY(-2px);
+  transition: 0.2s;
+}
+/*h
+
+f
+f
+f
+
+feBlendff
+
+hgh
+gh
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5f5;
+  }
+
+  /* Fil d'Ariane */
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5f5;
+  }
+
+  /* Fil d'Ariane */
+  .breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+  }
+
+  .breadcrumb li + li::before {
+    content: ">";
+    margin: 0 8px;
+    color: #555;
+  }
+
+  .breadcrumb a {
+    text-decoration: none;
+    color: #007BFF;
+  }
+
+  /* Mise en page principale */
+  .product-page {
+    display: flex;
+    gap: 20px; /* espace entre contenu et aside */
+  }
+
+  .product-content {
+    flex: 3;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .product-content h1 {
+    margin-top: 0;
+  }
+
+  .product-content .price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #E53935;
+    margin-bottom: 15px;
+  }
+
+  .product-content .features {
+    margin-top: 10px;
+  }
+
+  .product-content .features li {
+    margin-bottom: 5px;
+  }
+
+  aside {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    height: fit-content;
+  }
+
+  aside h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #333;
+  }
+
+  aside ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  aside li {
+    margin-bottom: 10px;
+  }
+
+  aside a {
+    text-decoration: none;
+    color: #007BFF;
+  }
+
+  aside a:hover {
+    text-decoration: underline;
+  }

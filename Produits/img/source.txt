@@ -1,0 +1,5 @@
+macBook1: https://www.apple.com/v/macbook-pro/specs/c/images/specs/16-inch/macbook_pro_16_inch__cqvg4x5ohjv6_large_2x.jpg
+mackBook2: https://www.01net.com/app/uploads/2024/11/MacBook-Pro-M4-Pro-11-1360x1020.jpg
+macBook3: https://www.bgr.com/img/gallery/m5-macbook-air-2026-review-no-longer-the-budget-macbook/keyboard-and-touchpad-1774393739.webp
+macBook4: https://www.bgr.com/img/gallery/m5-macbook-air-2026-review-no-longer-the-budget-macbook/display-and-webcam-1774393740.webp
+macBook5: https://www.bgr.com/img/gallery/m5-macbook-air-2026-review-no-longer-the-budget-macbook/speakers-1774393739.webp
